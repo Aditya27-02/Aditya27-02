@@ -1,4 +1,4 @@
-![V Aditya · Backend engineering, algorithms and open source](assets/aditya-header.svg)
+![V Aditya · Backend engineering, algorithms and open source](assets/aurora-name-reveal.svg)
 
 <p align="center"><strong>ABV-IIITM Gwalior &nbsp; / &nbsp; Class of 2030</strong></p>
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<title>V Aditya · Backend engineering, algorithms and open source</title>
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#839bc0" opacity=".09"/></pattern>
+<radialGradient id="halo"><stop stop-color="#e95641" stop-opacity=".11"/><stop offset="1" stop-color="#e95641" stop-opacity="0"/></radialGradient>
+<pattern id="code" width="60" height="30" patternUnits="userSpaceOnUse"><g font-family="monospace" font-weight="bold" font-size="10" fill="#f1f5ff"><text y="9">#%8@+X0=#%</text><text y="19" fill="#b4c5e2">@0%#9#%8+@</text><text y="29">8+#@%0#X%#</text></g></pattern>
+<linearGradient id="metal" x2=".3" y2="1"><stop stop-color="#fff7ed"/><stop offset=".44" stop-color="#ff9985"/><stop offset="1" stop-color="#fa493e"/></linearGradient>
+<path id="va" d="M746 184H790L832 300L879 184H922L849 360H814ZM869 360L942 184H977L1048 360H1003L959 243L912 360ZM959 287L980 340H938Z"/>
+<clipPath id="wipe"><rect x="715" y="130" width="365" height="290"><animate attributeName="height" dur="10s" repeatCount="indefinite" values="0;290;290;0" keyTimes="0;.23;.98;1"/></rect></clipPath>
+</defs>
+<style>
+.intro{animation:intro 10s linear infinite}
+@keyframes intro{0%,20%{opacity:0;transform:translateY(12px)}32%,94%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.intro{animation:none}.scan{display:none}.logo{clip-path:none}}
+</style>
+<rect width="1200" height="650" rx="24" fill="#080c17"/><rect width="1200" height="650" fill="url(#grid)"/>
+<ellipse cx="902" cy="275" rx="340" ry="310" fill="url(#halo)"/>
+<g font-family="monospace" fill="#9ba9c1" font-size="17">
+<text x="50" y="54" letter-spacing="3">VA / DEVELOPER PROFILE</text><text x="1148" y="54" text-anchor="end">@Aditya27-02</text>
+<g fill="none" stroke="#ff8877"><circle cx="900" cy="275" r="205" opacity=".18"/><circle cx="900" cy="275" r="195" stroke-dasharray="125 44 7 80" opacity=".48"/><circle cx="900" cy="275" r="213" stroke-dasharray="1 11" opacity=".42"/></g>
+<g class="logo" clip-path="url(#wipe)"><use href="#va" transform="translate(4 8)" fill="#792f39"/><use href="#va" fill="url(#metal)"/><use href="#va" fill="url(#code)" opacity=".3"/></g>
+<path class="scan" d="M727 130H1073" stroke="#ff6b58" stroke-width="3" opacity="0"><animateTransform attributeName="transform" type="translate" values="0 0;0 290;0 290" keyTimes="0;.23;1" dur="10s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.02;.21;.23;1" dur="10s" repeatCount="indefinite"/></path>
+<g class="intro"><text x="50" y="155" letter-spacing="4" fill="#ff7864" font-size="19">HELLO, WORLD. I'M</text>
+<g font-size="116" font-weight="bold"><text x="50" y="276" fill="#404762">V Aditya</text><text x="50" y="272" fill="url(#code)">V Aditya</text></g>
+<text x="50" y="394" font-size="27" fill="#edf2ff">Backend engineering</text><text x="50" y="432" font-size="21">Algorithms / Open source</text></g>
+<path d="M50 508H1150" stroke="#303543"/>
+<g transform="translate(50 0)"><circle cx="5" cy="550" r="4" fill="#ff705c"/><text x="21" y="556" letter-spacing="2">BACKEND</text><text y="606" font-size="32" fill="#f1f4ff">Node.js</text></g><g transform="translate(333 0)"><circle cx="5" cy="550" r="4" fill="#ff705c"/><text x="21" y="556" letter-spacing="2">DATABASE</text><text y="606" font-size="32" fill="#f1f4ff">PostgreSQL</text></g><g transform="translate(616 0)"><circle cx="5" cy="550" r="4" fill="#ff705c"/><text x="21" y="556" letter-spacing="2">ALGORITHMS</text><text y="606" font-size="32" fill="#f1f4ff">C / C++</text></g><g transform="translate(899 0)"><circle cx="5" cy="550" r="4" fill="#ff705c"/><text x="21" y="556" letter-spacing="2">CLASS OF</text><text y="606" font-size="32" fill="#f1f4ff">2030</text></g></g></svg>

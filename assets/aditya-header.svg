@@ -1,6 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="342" viewBox="0 0 1200 342">
-<defs><linearGradient id="ice" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#74f4e8"/></linearGradient><radialGradient id="a"><stop stop-color="#12465b"/><stop offset="1" stop-color="#090e1b"/></radialGradient><path id="name" d="M52 104h14v14h-14ZM108 104h14v14h-14ZM52 118h14v14h-14ZM108 118h14v14h-14ZM52 132h14v14h-14ZM108 132h14v14h-14ZM52 146h14v14h-14ZM108 146h14v14h-14ZM52 160h14v14h-14ZM108 160h14v14h-14ZM66 174h14v14h-14ZM94 174h14v14h-14ZM80 188h14v14h-14ZM234 104h14v14h-14ZM248 104h14v14h-14ZM262 104h14v14h-14ZM220 118h14v14h-14ZM276 118h14v14h-14ZM220 132h14v14h-14ZM276 132h14v14h-14ZM220 146h14v14h-14ZM234 146h14v14h-14ZM248 146h14v14h-14ZM262 146h14v14h-14ZM276 146h14v14h-14ZM220 160h14v14h-14ZM276 160h14v14h-14ZM220 174h14v14h-14ZM276 174h14v14h-14ZM220 188h14v14h-14ZM276 188h14v14h-14ZM304 104h14v14h-14ZM318 104h14v14h-14ZM332 104h14v14h-14ZM346 104h14v14h-14ZM304 118h14v14h-14ZM360 118h14v14h-14ZM304 132h14v14h-14ZM360 132h14v14h-14ZM304 146h14v14h-14ZM360 146h14v14h-14ZM304 160h14v14h-14ZM360 160h14v14h-14ZM304 174h14v14h-14ZM360 174h14v14h-14ZM304 188h14v14h-14ZM318 188h14v14h-14ZM332 188h14v14h-14ZM346 188h14v14h-14ZM388 104h14v14h-14ZM402 104h14v14h-14ZM416 104h14v14h-14ZM430 104h14v14h-14ZM444 104h14v14h-14ZM416 118h14v14h-14ZM416 132h14v14h-14ZM416 146h14v14h-14ZM416 160h14v14h-14ZM416 174h14v14h-14ZM388 188h14v14h-14ZM402 188h14v14h-14ZM416 188h14v14h-14ZM430 188h14v14h-14ZM444 188h14v14h-14ZM472 104h14v14h-14ZM486 104h14v14h-14ZM500 104h14v14h-14ZM514 104h14v14h-14ZM528 104h14v14h-14ZM500 118h14v14h-14ZM500 132h14v14h-14ZM500 146h14v14h-14ZM500 160h14v14h-14ZM500 174h14v14h-14ZM500 188h14v14h-14ZM556 104h14v14h-14ZM612 104h14v14h-14ZM556 118h14v14h-14ZM612 118h14v14h-14ZM570 132h14v14h-14ZM598 132h14v14h-14ZM584 146h14v14h-14ZM584 160h14v14h-14ZM584 174h14v14h-14ZM584 188h14v14h-14ZM654 104h14v14h-14ZM668 104h14v14h-14ZM682 104h14v14h-14ZM640 118h14v14h-14ZM696 118h14v14h-14ZM640 132h14v14h-14ZM696 132h14v14h-14ZM640 146h14v14h-14ZM654 146h14v14h-14ZM668 146h14v14h-14ZM682 146h14v14h-14ZM696 146h14v14h-14ZM640 160h14v14h-14ZM696 160h14v14h-14ZM640 174h14v14h-14ZM696 174h14v14h-14ZM640 188h14v14h-14ZM696 188h14v14h-14Z"/><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6995a8" opacity=".24"/></pattern></defs>
-<rect width="1200" height="342" fill="#090e1b"/><ellipse cx="977" cy="176" rx="455" ry="321" fill="url(#a)"/><rect width="1200" height="342" fill="url(#dots)"/>
-<g transform="translate(214 0)" font-family="monospace" fill="#68f6dc"><circle cx="60" cy="55" r="6"></circle><text x="81" y="62" font-size="19" letter-spacing="3">@ADITYA27-02</text>
-<use xlink:href="#name" x="10" y="12" fill="#31548a"/><use xlink:href="#name" x="9" y="11" fill="#31548a"/><use xlink:href="#name" x="8" y="10" fill="#31548a"/><use xlink:href="#name" x="7" y="9" fill="#31548a"/><use xlink:href="#name" x="6" y="8" fill="#31548a"/><use xlink:href="#name" x="5" y="7" fill="#167e89"/><use xlink:href="#name" x="4" y="6" fill="#167e89"/><use xlink:href="#name" x="3" y="5" fill="#167e89"/><use xlink:href="#name" x="2" y="4" fill="#167e89"/><use xlink:href="#name" x="1" y="3" fill="#167e89"/><use xlink:href="#name" fill="url(#ice)"/>
-<text x="52" y="272" font-size="24" fill="#d1e3fa">Backend engineering  /  Algorithms  /  Open source</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342">
+<title>V Aditya · Backend engineering, algorithms and open source</title>
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#839bc0" opacity=".09"/></pattern>
+<radialGradient id="halo"><stop stop-color="#e95641" stop-opacity=".11"/><stop offset="1" stop-color="#e95641" stop-opacity="0"/></radialGradient>
+<pattern id="code" width="60" height="30" patternUnits="userSpaceOnUse"><g font-family="monospace" font-weight="bold" font-size="10" fill="#f1f5ff"><text y="9">#%8@+X0=#%</text><text y="19" fill="#b4c5e2">@0%#9#%8+@</text><text y="29">8+#@%0#X%#</text></g></pattern>
+<linearGradient id="beam"><stop stop-color="#ff725c" stop-opacity="0"/><stop offset="1" stop-color="#ff9377"/></linearGradient>
+</defs>
+<style>
+.name{animation:reveal 10s infinite linear}
+.scan{animation:scan 10s infinite linear}
+@keyframes reveal{0%{clip-path:inset(0 82% 0 0);opacity:.4}15%,94%{clip-path:inset(0 0 0 0);opacity:1}100%{opacity:0;clip-path:inset(0 0 0 0)}}
+@keyframes scan{0%{transform:translateX(216px);opacity:0}2%,13%{opacity:.85}15%,100%{transform:translateX(1200px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.name,.scan{animation:none}.scan{display:none}}
+</style>
+<rect width="1200" height="342" rx="20" fill="#080d19"/><rect width="1200" height="342" fill="url(#grid)"/><ellipse cx="600" cy="165" rx="525" ry="220" fill="url(#halo)"/>
+<g font-family="monospace" text-anchor="middle">
+<text x="600" y="55" font-size="19" letter-spacing="5" fill="#ff7962">HELLO, WORLD. I'M</text>
+<g class="name" font-weight="bold" font-size="156"><text x="600" y="205" fill="#202737">V Aditya</text><text x="600" y="201" fill="url(#code)">V Aditya</text></g>
+<rect class="scan" y="80" width="5" height="152" opacity="0" fill="url(#beam)"/>
+<text x="600" y="278" font-size="23" fill="#dbe3f1">Backend engineering <tspan fill="#ff735a"> / </tspan> Algorithms <tspan fill="#ff735a"> / </tspan> Open source</text>
+<text x="600" y="318" font-size="17" letter-spacing="2" fill="#99a9c3">@Aditya27-02</text></g></svg>

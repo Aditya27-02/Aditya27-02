@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342">
+<title>V Aditya · Backend engineering, algorithms and open source</title>
+<defs>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#839bc0" opacity=".09"/></pattern>
+<radialGradient id="halo"><stop stop-color="#e95641" stop-opacity=".11"/><stop offset="1" stop-color="#e95641" stop-opacity="0"/></radialGradient>
+<pattern id="code" width="60" height="30" patternUnits="userSpaceOnUse"><g font-family="monospace" font-weight="bold" font-size="10" fill="#f1f5ff"><text y="9">#%8@+X0=#%</text><text y="19" fill="#b4c5e2">@0%#9#%8+@</text><text y="29">8+#@%0#X%#</text></g></pattern>
+<linearGradient id="beam"><stop stop-color="#ff725c" stop-opacity="0"/><stop offset="1" stop-color="#ff9377"/></linearGradient>
+</defs>
+<style>
+.name{animation:reveal 6s infinite linear}
+.scan{animation:scan 6s infinite linear}
+@keyframes reveal{0%{clip-path:inset(0 82% 0 0);opacity:.4}30%,92%{clip-path:inset(0 0 0 0);opacity:1}100%{opacity:0;clip-path:inset(0 0 0 0)}}
+@keyframes scan{0%{transform:translateX(216px);opacity:0}2%,28%{opacity:.85}30%,100%{transform:translateX(1200px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.name,.scan{animation:none}.scan{display:none}}
+</style>
+<rect width="1200" height="342" rx="20" fill="#080d19"/><rect width="1200" height="342" fill="url(#grid)"/><ellipse cx="600" cy="165" rx="525" ry="220" fill="url(#halo)"/>
+<g font-family="monospace" text-anchor="middle">
+<text x="600" y="55" font-size="19" letter-spacing="5" fill="#ff7962">HELLO, WORLD. I'M</text>
+<g class="name" font-weight="bold" font-size="156"><text x="600" y="205" fill="#48536a">V Aditya</text><text x="600" y="201" fill="url(#code)">V Aditya</text></g>
+<rect class="scan" y="80" width="5" height="152" opacity="0" fill="url(#beam)"/>
+<text x="600" y="278" font-size="23" fill="#dbe3f1">Backend engineering <tspan fill="#ff735a"> / </tspan> Algorithms <tspan fill="#ff735a"> / </tspan> Open source</text>
+<text x="600" y="318" font-size="17" letter-spacing="2" fill="#99a9c3">@Aditya27-02</text></g></svg>

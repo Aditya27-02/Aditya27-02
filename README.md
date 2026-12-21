@@ -18,6 +18,10 @@ A winter relief dispatch prototype. It allocates limited supplies by priority, t
 
 ## Selected open source work
 
+[![Pull request activity — 12 submitted, 5 open, 2 merged and 5 closed unmerged, with a timeline of six selected contributions](assets/timeline.svg)](https://github.com/search?q=is%3Apr+author%3AAditya27-02&type=pullrequests)
+
+<sub>Pull requests by opening date (UTC) · Status as of 21 December 2026</sub>
+
 | Project | The problem I worked on | Pull request |
 | :--- | :--- | :--- |
 | **Simple Invoicing** · TypeScript | Let users choose a document type before saving an HTML design, so a delivery challan isn’t rejected as an incomplete tax invoice. | [#1878](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1878) |

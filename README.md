@@ -18,18 +18,27 @@ A winter relief dispatch prototype. It allocates limited supplies by priority, t
 
 ## Selected open source work
 
-[![Pull request activity — 12 submitted, 5 open, 2 merged and 5 closed unmerged, with a timeline of six selected contributions](assets/timeline.svg)](https://github.com/search?q=is%3Apr+author%3AAditya27-02&type=pullrequests)
+[View merged contributions](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Amerged&type=pullrequests) · [View open pull requests](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aopen&type=pullrequests)
 
-<sub>Pull requests by opening date (UTC) · Status as of 21 December 2026</sub>
+### Merged
 
-| Project | The problem I worked on | Pull request |
+| Project | What changed | PR |
 | :--- | :--- | :--- |
-| **Simple Invoicing** · TypeScript | Let users choose a document type before saving an HTML design, so a delivery challan isn’t rejected as an incomplete tax invoice. | [#1878](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1878) |
-| **Linedesk** · TypeScript | Include extra calendar dates in availability checks so a meeting added with `RDATE` can’t be booked over. | [#369](https://github.com/linedesk/linedesk/pull/369) |
-| **Prometheus** · Go | Stop large index merges when the caller cancels and surface errors from individual inputs. | [#20841](https://github.com/prometheus/prometheus/pull/20841) |
-| **Vite** · TypeScript | Catch edits and deletions during a module’s first load, before it appears in the module graph. | [#24411](https://github.com/vitejs/vite/pull/24411) |
+| **Flight Shield** | The cache now removes expired entries before evicting a live entry when it reaches capacity. | [#67](https://github.com/mayankcodes-dev/flight-shield/pull/67) |
+| **Simple Invoicing** · TypeScript | Imported HTML opens as a draft so users can choose the document type before saving. | [#1878](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1878) |
 | **Conveno** · TypeScript | Added `conveno status --json` for scripts and covered the output with four CLI tests. | [#261](https://github.com/0xPixelNinja/conveno/pull/261) |
 | **AURA** · Python | Fixed a path that let students skip reassessment before applying a skill to a new problem. | [#1](https://github.com/jwalith4418-Mj/aura/pull/1) |
+
+### In review
+
+| Project | Proposed fix | PR |
+| :--- | :--- | :--- |
+| **LLM Router** · TypeScript | Keep a late save response from undoing a newer model selection or replacing its confirmation. | [#48](https://github.com/study8677/llm-router/pull/48) |
+| **Firmable** · Python and TypeScript | Report a busy port with one clear error in both servers and reject invalid port formats in TypeScript. | [#76](https://github.com/Firmable/firmable-api-gtm-starter-kit/pull/76) |
+| **SnowflakeKit** · Python | Let Python callers use the same `default` preset as the CLI, including when the epoch is zero. | [#50](https://github.com/Iamsdt/snowflakekit/pull/50) |
+| **Prometheus** · Go | Stop large index merges when the caller cancels and surface errors from individual inputs. | [#20841](https://github.com/prometheus/prometheus/pull/20841) |
+| **Vite** · TypeScript | Catch edits and deletions during a module’s first load, before it appears in the module graph. | [#24411](https://github.com/vitejs/vite/pull/24411) |
+| **Linedesk** · TypeScript | Include extra calendar dates in availability checks so a meeting added with `RDATE` can’t be booked over. | [#369](https://github.com/linedesk/linedesk/pull/369) |
 
 ## What happens when a query gets canceled?
 

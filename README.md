@@ -16,29 +16,33 @@ I’m Aditya. I build backend APIs and study algorithms in C and C++. I’m espe
 
 A winter relief dispatch prototype. It allocates limited supplies by priority, then checks who can claim or complete each delivery. [Try the local demo](https://github.com/Aditya27-02/FrostLink#quick-start) to see how it handles competing claims.
 
-## Selected open source work
+## Open source
 
-[View merged contributions](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Amerged&type=pullrequests) · [View open pull requests](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aopen&type=pullrequests)
+Public pull requests in other people’s repositories · 28 December 2026
 
-### Merged
+[**29 submitted**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic&type=pullrequests) &nbsp; · &nbsp; [**12 merged**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Amerged&type=pullrequests) &nbsp; · &nbsp; [**12 open**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aopen&type=pullrequests) &nbsp; · &nbsp; [**5 closed without merging**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aclosed+-is%3Amerged&type=pullrequests)
+
+### Selected merges
 
 | Project | What changed | PR |
 | :--- | :--- | :--- |
-| **Flight Shield** | The cache now removes expired entries before evicting a live entry when it reaches capacity. | [#67](https://github.com/mayankcodes-dev/flight-shield/pull/67) |
-| **Simple Invoicing** · TypeScript | Imported HTML opens as a draft so users can choose the document type before saving. | [#1878](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/pull/1878) |
-| **Conveno** · TypeScript | Added `conveno status --json` for scripts and covered the output with four CLI tests. | [#261](https://github.com/0xPixelNinja/conveno/pull/261) |
-| **AURA** · Python | Fixed a path that let students skip reassessment before applying a skill to a new problem. | [#1](https://github.com/jwalith4418-Mj/aura/pull/1) |
+| **Postkitty** | Chat and terminal reports now list skipped checks, so a passing result shows what went untested. | [#76](https://github.com/mertkayacs/postkitty/pull/76) |
+| **Tholos** | The agent editor keeps unsaved changes when the selected model disappears. | [#107](https://github.com/mertkayacs/tholos/pull/107) |
+| **SNAGLINE** | Authorization rules reject blank or non-string arguments and identify the offending position. | [#1242](https://github.com/Under-Research-Labs/SNAGLINE/pull/1242) |
+| **Open GPT Live** | Playback timing updates that arrive after an interruption or failure are ignored. | [#63](https://github.com/study8677/open-gpt-live/pull/63) |
+| **SnowflakeKit** | Python callers can use the CLI’s `default` preset, including with an epoch of zero. | [#50](https://github.com/Iamsdt/snowflakekit/pull/50) |
+| **LLM Router** | A slow save response can no longer overwrite a newer model selection. | [#48](https://github.com/study8677/llm-router/pull/48) |
+| **Flight Shield** | The cache reclaims expired entries before evicting a live one. | [#67](https://github.com/mayankcodes-dev/flight-shield/pull/67) |
 
-### In review
+### Recently opened
 
-| Project | Proposed fix | PR |
+| Project | Proposed change | PR |
 | :--- | :--- | :--- |
-| **LLM Router** · TypeScript | Keep a late save response from undoing a newer model selection or replacing its confirmation. | [#48](https://github.com/study8677/llm-router/pull/48) |
-| **Firmable** · Python and TypeScript | Report a busy port with one clear error in both servers and reject invalid port formats in TypeScript. | [#76](https://github.com/Firmable/firmable-api-gtm-starter-kit/pull/76) |
-| **SnowflakeKit** · Python | Let Python callers use the same `default` preset as the CLI, including when the epoch is zero. | [#50](https://github.com/Iamsdt/snowflakekit/pull/50) |
-| **Prometheus** · Go | Stop large index merges when the caller cancels and surface errors from individual inputs. | [#20841](https://github.com/prometheus/prometheus/pull/20841) |
-| **Vite** · TypeScript | Catch edits and deletions during a module’s first load, before it appears in the module graph. | [#24411](https://github.com/vitejs/vite/pull/24411) |
-| **Linedesk** · TypeScript | Include extra calendar dates in availability checks so a meeting added with `RDATE` can’t be booked over. | [#369](https://github.com/linedesk/linedesk/pull/369) |
+| **Distill** | Keep the first server-sent event when a stream starts with a UTF-8 byte order mark. | [#134](https://github.com/modelpath-dev/Distill/pull/134) |
+| **Open Readiness Tower** | Distinguish late events from malformed input in both the in-memory and Redis event buses. | [#146](https://github.com/PAG-droid/open-readiness-tower/pull/146) |
+| **cc-otel-sink** | Accept both `--day DATE` and `--day=DATE` and report missing or invalid dates. | [#8](https://github.com/Marcello00921/cc-otel-sink/pull/8) |
+| **Loadcap** | Show days and hours for runs lasting 24 hours or longer. | [#85](https://github.com/Ibrahem-al/loadcap/pull/85) |
+| **Agents Hub** | Let keyboard users switch between French and English and remember the choice across visits. | [#18](https://github.com/marissa274/agents-hub/pull/18) |
 
 ## What happens when a query gets canceled?
 

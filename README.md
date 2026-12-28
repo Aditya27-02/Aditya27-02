@@ -1,39 +1,40 @@
-![V Aditya · Backend engineering, algorithms and open source](assets/summit.svg)
+![V Aditya · Backend engineering, algorithms and open source](assets/ascii-intro.svg)
 
-<p align="center"><strong>ABV-IIITM Gwalior &nbsp; · &nbsp; Class of 2030</strong><br>
-<a href="https://www.linkedin.com/in/v-aditya-354413384">LinkedIn</a> &nbsp; / &nbsp; <a href="#frostlink">FrostLink</a> &nbsp; / &nbsp; <a href="#open-source">Open source</a> &nbsp; / &nbsp; <a href="#engineering-notes">Engineering notes</a></p>
+<p align="center"><strong>ABV-IIITM Gwalior &nbsp; / &nbsp; Class of 2030</strong></p>
 
-I’m Aditya. I build backend APIs and study algorithms in C and C++. My favorite bugs come down to timing. What if the first request finishes last? What if two volunteers claim the same delivery?
+<p align="center">
+  <a href="https://www.linkedin.com/in/v-aditya-354413384">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3AAditya27-02+is%3Aopen&amp;type=pullrequests">Open pull requests</a> &nbsp; · &nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3AAditya27-02+is%3Amerged&amp;type=pullrequests">Merged pull requests</a>
+</p>
+
+I’m Aditya. I build backend APIs and study algorithms in C and C++. I’m especially interested in what happens when a request gets canceled, data changes mid-load, or two people try to claim the same task.
+
+## Featured project
+
+**[FrostLink](https://github.com/Aditya27-02/FrostLink)** · Node.js, JavaScript and Cedar
+
+A winter relief dispatch prototype. It allocates limited supplies by priority, then checks who can claim or complete each delivery. [Try the local demo](https://github.com/Aditya27-02/FrostLink#quick-start) to see how it handles competing claims.
 
 ## Open source
 
-![29 public external PRs submitted, 12 merged, 12 open and 5 closed without merging. Selected opening dates for Prometheus, Flight Shield, LLM Router, Tholos and Distill.](assets/route.svg)
+Public pull requests in other people’s repositories · 28 December 2026
 
-<sub>Public external PRs · 28 Dec 2026 · Selected opening dates in UTC</sub>
+[**29 submitted**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic&type=pullrequests) &nbsp; · &nbsp; [**12 merged**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Amerged&type=pullrequests) &nbsp; · &nbsp; [**12 open**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aopen&type=pullrequests) &nbsp; · &nbsp; [**5 closed without merging**](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aclosed+-is%3Amerged&type=pullrequests)
 
-[All submissions](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic&type=pullrequests) · [Merged](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Amerged&type=pullrequests) · [Open](https://github.com/search?q=is%3Apr+author%3AAditya27-02+-user%3AAditya27-02+is%3Apublic+is%3Aopen&type=pullrequests)
-
-### Three fixes that shipped
-
-| Merged PR | The edge case |
-| :--- | :--- |
-| [LLM Router #48](https://github.com/study8677/llm-router/pull/48) | Save A finishes after save B. The older response can no longer undo the newer selection. |
-| [Flight Shield #67](https://github.com/mayankcodes-dev/flight-shield/pull/67) | A full cache still contains expired entries. It now clears them before evicting a live one. |
-| [Tholos #107](https://github.com/mertkayacs/tholos/pull/107) | A model disappears while someone is editing an agent. Their unsaved changes now survive. |
-
-<details>
-<summary><strong>More merges and five recent submissions</strong></summary>
-
-#### More merged work
+### Selected merges
 
 | Project | What changed | PR |
 | :--- | :--- | :--- |
 | **Postkitty** | Chat and terminal reports now list skipped checks, so a passing result shows what went untested. | [#76](https://github.com/mertkayacs/postkitty/pull/76) |
+| **Tholos** | The agent editor keeps unsaved changes when the selected model disappears. | [#107](https://github.com/mertkayacs/tholos/pull/107) |
 | **SNAGLINE** | Authorization rules reject blank or non-string arguments and identify the offending position. | [#1242](https://github.com/Under-Research-Labs/SNAGLINE/pull/1242) |
 | **Open GPT Live** | Playback timing updates that arrive after an interruption or failure are ignored. | [#63](https://github.com/study8677/open-gpt-live/pull/63) |
 | **SnowflakeKit** | Python callers can use the CLI’s `default` preset, including with an epoch of zero. | [#50](https://github.com/Iamsdt/snowflakekit/pull/50) |
+| **LLM Router** | A slow save response can no longer overwrite a newer model selection. | [#48](https://github.com/study8677/llm-router/pull/48) |
+| **Flight Shield** | The cache reclaims expired entries before evicting a live one. | [#67](https://github.com/mayankcodes-dev/flight-shield/pull/67) |
 
-#### Submitted on 28 December
+### Recently opened
 
 | Project | Proposed change | PR |
 | :--- | :--- | :--- |
@@ -43,31 +44,20 @@ I’m Aditya. I build backend APIs and study algorithms in C and C++. My favorit
 | **Loadcap** | Show days and hours for runs lasting 24 hours or longer. | [#85](https://github.com/Ibrahem-al/loadcap/pull/85) |
 | **Agents Hub** | Let keyboard users switch between French and English and remember the choice across visits. | [#18](https://github.com/marissa274/agents-hub/pull/18) |
 
-</details>
+## What happens when a query gets canceled?
 
-## FrostLink
-
-**Who gets the last blanket, and who can deliver it?**
-
-I built [FrostLink](https://github.com/Aditya27-02/FrostLink) to explore winter relief dispatch. It prioritizes requests when supplies run low. Cedar policies determine who can claim a delivery and who can mark it complete.
-
-[Run the local demo →](https://github.com/Aditya27-02/FrostLink#quick-start) &nbsp; `Node.js` `JavaScript` `Cedar`
-
-## Engineering notes
-
-### How much work happens after you cancel a query?
-
-In a local test for [Prometheus #20841](https://github.com/prometheus/prometheus/pull/20841), I canceled a query after the first of 4,096 series. The original iterator returned all **4,095** remaining series. With periodic cancellation checks, it returned **126** more before reporting `context.Canceled`.
-
-<details>
-<summary>See the comparison and the trade-off</summary>
+I like chasing down bugs that only show up when the timing is just right. In [Prometheus #20841](https://github.com/prometheus/prometheus/pull/20841), I wanted to know how much work an iterator would keep doing after the caller had already stopped waiting.
 
 ![Local Prometheus test. The original iterator returned 4,095 more series after cancellation. With periodic checks it returned 126.](assets/cancellation.svg)
 
-Checking more often lets the iterator stop sooner. Each check also costs time on queries that run to completion. The next question is how that trade-off changes as more input lists enter the merge.
+I canceled a local query after the first of 4,096 series. With periodic checks, the iterator reported `context.Canceled` after another 126 series. Checking more often can stop wasted work sooner, but it also adds overhead to queries that run to completion.
 
-</details>
+## At my workbench
 
-### Tools I use
+| Focus | What I’m exploring |
+| :--- | :--- |
+| **Backend** | Building Express APIs backed by PostgreSQL and testing unexpected inputs with Postman. |
+| **Algorithms** | Comparing runtime and memory costs of different data structures in C and C++. |
+| **Local models** | Streaming model responses with Python and Ollama. |
 
 ![C, C++, Go, Python, JavaScript, TypeScript, Node.js, Express, PostgreSQL, Git, Postman and Ollama](assets/toolkit.svg)

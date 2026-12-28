@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title" font-family="monospace" text-anchor="middle" fill="#fff7ea">
+<title id="title">Public external pull requests on 28 December 2026. 29 submitted, 12 merged, 12 open, 5 closed without merging. Selected opening dates below.</title>
+<style>@media(prefers-reduced-motion:no-preference){.trail{animation:flow 9s linear infinite}@keyframes flow{to{stroke-dashoffset:-160}}}</style>
+<rect width="1200" height="310" fill="#0d112d" rx="20"/>
+<g transform="translate(150 0)"><text y="72" font-size="54" font-weight="bold" fill="#fff7ea">29</text><text y="108" font-size="21" letter-spacing="1.5">SUBMITTED</text></g>
+<g transform="translate(450 0)"><text y="72" font-size="54" font-weight="bold" fill="#c4abff">12</text><text y="108" font-size="21" letter-spacing="1.5">MERGED</text></g>
+<g transform="translate(750 0)"><text y="72" font-size="54" font-weight="bold" fill="#7ce5ca">12</text><text y="108" font-size="21" letter-spacing="1.5">OPEN</text></g>
+<g transform="translate(1050 0)"><text y="72" font-size="54" font-weight="bold" fill="#ffaf97">5</text><text y="108" font-size="21" letter-spacing="1.5">CLOSED UNMERGED</text></g>
+<path d="M0 140H1200" stroke="#363759"/>
+<path d="M120 183H1080" stroke="#5c5798" stroke-width="4"/>
+<path d="M120 183H1080" class="trail" stroke="#f9c59c" stroke-width="4" stroke-dasharray="12 148"/>
+<g transform="translate(120 183)"><rect x="-12" y="-12" width="24" height="24" rx="4" stroke="#0d112d" stroke-width="6" fill="#7ce5ca"/><text y="47" font-size="24" font-weight="bold">Prometheus</text><text y="83" font-size="20" fill="#c9c9ef">12 DEC · #20841</text></g>
+<g transform="translate(360 183)"><rect x="-12" y="-12" width="24" height="24" rx="4" stroke="#0d112d" stroke-width="6" fill="#c4abff"/><text y="47" font-size="24" font-weight="bold">Flight Shield</text><text y="83" font-size="20" fill="#c9c9ef">22 DEC · #67</text></g>
+<g transform="translate(600 183)"><rect x="-12" y="-12" width="24" height="24" rx="4" stroke="#0d112d" stroke-width="6" fill="#c4abff"/><text y="47" font-size="24" font-weight="bold">LLM Router</text><text y="83" font-size="20" fill="#c9c9ef">23 DEC · #48</text></g>
+<g transform="translate(840 183)"><rect x="-12" y="-12" width="24" height="24" rx="4" stroke="#0d112d" stroke-width="6" fill="#c4abff"/><text y="47" font-size="24" font-weight="bold">Tholos</text><text y="83" font-size="20" fill="#c9c9ef">26 DEC · #107</text></g>
+<g transform="translate(1080 183)"><rect x="-12" y="-12" width="24" height="24" rx="4" stroke="#0d112d" stroke-width="6" fill="#7ce5ca"/><text y="47" font-size="24" font-weight="bold">Distill</text><text y="83" font-size="20" fill="#c9c9ef">28 DEC · #134</text></g></svg>
